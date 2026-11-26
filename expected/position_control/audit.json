@@ -1,0 +1,12 @@
+{
+  "coefficient_diagnostics": {
+    "same_direction_all_folds": 13,
+    "total_contrasts": 24,
+    "fold_correlations": {
+      "fold_1/fold_2": 0.8675928613620965,
+      "fold_1/fold_3": 0.6436018447201342,
+      "fold_2/fold_3": 0.8804774369814755
+    },
+    "minimum_training_support": 406
+  }
+}

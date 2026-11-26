@@ -1,0 +1,6 @@
+/data/
+/outputs/
+/.heptadrank-source-*/
+.venv/
+__pycache__/
+*.py[cod]
